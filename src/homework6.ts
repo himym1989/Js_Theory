@@ -90,4 +90,3 @@ const desserts = [
         { name: "Булочка с Изюмом", price: 28 }
     ];
 
-    desserts.sort((a,b) => return )

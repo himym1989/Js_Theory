@@ -56,7 +56,6 @@ const user1 = {
 }
 
 // console.log(user1?.userInfo?.address?.house)
-let a = 10
 const obj = {
   a: 1,
   b: 2,
@@ -98,7 +97,7 @@ const source = {
   },
 }
 
-let target = {
+const target = {
 //   greet: source.greet,
 } as typeof source
 Object.assign(target, source)
@@ -106,5 +105,4 @@ Object.assign(target, source)
 console.log(source.greet('lena'))
 console.log(target.greet('vlad'))
 
-target = [1,2,3]
 console.log(target)
