@@ -19,7 +19,7 @@ class Song {
 const song = new Song('OE', 'Na nebi')
 console.log(song.author)
 
-class Shape {
+class Shape1 {
   #name: string
   #sides: number
   #sideLength: number
@@ -39,10 +39,10 @@ class Shape {
   }
 }
 
-const square = new Shape('square', 4, 5)
+const square = new Shape1('square', 4, 5)
 console.log(square.calcPerimeter())
 console.log(square.name)
 
-const triangle = new Shape('triangle', 3, 3)
+const triangle = new Shape1('triangle', 3, 3)
 console.log(triangle.calcPerimeter())
 console.log(triangle.name)
